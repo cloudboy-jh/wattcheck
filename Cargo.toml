@@ -1,0 +1,16 @@
+[workspace]
+resolver = "2"
+members = ["crates/wattcheck-core"]
+default-members = ["crates/wattcheck-core"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "USB-C cable analyzer and e-marker inspector for macOS Apple Silicon"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+quick-xml = "0.31"
+base64 = "0.22"

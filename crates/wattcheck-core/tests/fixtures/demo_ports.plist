@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+  <dict>
+    <key>IOClass</key><string>IOPortTransportStateCC</string>
+    <key>ParentBuiltInPortNumber</key><integer>1</integer>
+    <key>Active</key><true/>
+    <key>TransportsActive</key><string>[CC, USB2]</string>
+    <key>IORegistryEntryChildren</key>
+    <array>
+      <dict>
+        <key>IOClass</key><string>IOPortTransportComponentCCUSBPDSOPp</string>
+        <key>Specification Revision</key><integer>3</integer>
+        <key>Metadata</key>
+        <dict>
+          <key>VDOs</key>
+          <array>
+            <data>NBIAGA==</data>
+            <data>AAAAAA==</data>
+            <data>AAAAAA==</data>
+            <data>ICAAAA==</data>
+          </array>
+        </dict>
+      </dict>
+    </array>
+  </dict>
+  <dict>
+    <key>IOClass</key><string>IOPortTransportStateCC</string>
+    <key>ParentBuiltInPortNumber</key><integer>2</integer>
+    <key>Active</key><true/>
+    <key>TransportsActive</key><string>[CC, USB3, USB2]</string>
+    <key>IORegistryEntryChildren</key>
+    <array>
+      <dict>
+        <key>IOClass</key><string>IOPortTransportComponentCCUSBPDSOPp</string>
+        <key>Specification Revision</key><integer>3</integer>
+        <key>Vendor ID</key><integer>10522</integer>
+        <key>Product ID</key><integer>4660</integer>
+        <key>Metadata</key>
+        <dict>
+          <key>VDOs</key>
+          <array>
+            <data>GikAGA==</data>
+            <data>AAAAAA==</data>
+            <data>NBIAAQ==</data>
+            <data>QyAAAA==</data>
+          </array>
+        </dict>
+      </dict>
+    </array>
+  </dict>
+  <dict>
+    <key>IOClass</key><string>IOPortTransportStateCC</string>
+    <key>ParentBuiltInPortNumber</key><integer>3</integer>
+    <key>Active</key><true/>
+    <key>TransportsActive</key><string>[CC, USB2]</string>
+    <key>IORegistryEntryChildren</key>
+    <array>
+      <dict>
+        <key>IOClass</key><string>IOPortTransportComponentCCUSBPDSOPp</string>
+        <key>Specification Revision</key><integer>3</integer>
+        <key>Metadata</key>
+        <dict>
+          <key>VDOs</key>
+          <array>
+            <data>AAAAGA==</data>
+            <data>AAAAAA==</data>
+            <data>AAAAAA==</data>
+            <data>RCYAAA==</data>
+          </array>
+        </dict>
+      </dict>
+    </array>
+  </dict>
+  <dict>
+    <key>IOClass</key><string>IOPortTransportStateCC</string>
+    <key>ParentBuiltInPortNumber</key><integer>4</integer>
+    <key>Active</key><false/>
+    <key>TransportsActive</key><string>[]</string>
+  </dict>
+</array>
+</plist>
